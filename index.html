@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+
+        <!-- Meta -->
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width , initial-scale=1.0 " >
+        <title> Mohaddeseh Movie theather </title>
+
+        <!-- links -->
+        <link rel="stylesheet" href="css/style.css" >
+
+        <!-- google font -->
+         
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <!-- Header section-->
+        <header>
+            <h2> Mohi Movie Theather</h2>
+        </header>
+
+
+
+        <!-- Main section-->
+        <main >
+            <section class="theather">
+                <div  class="screen "> 
+                <video  controls > 
+                     <source src="media/trailer of interstellar.mp4" type="video/mp4">
+                </video>
+                </div>
+
+                <div class="buttons">
+                    <button onclick="restartVideo()"> ▶ Play Again</button>
+                    <button onclick="rateMovie()">⭐ Rate Movie</button>
+                </div>
+            </section>
+        </main>
+                <script>
+                    function restartVideo() {
+                        const video = document.querySelector("video");
+                        video.currentTime = 0;
+                        video.play();
+                    }
+
+                    function rateMovie() {
+                        alert("Thanks for rating! ⭐");
+                    }
+
+                </script>
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+
+
+        <!-- footer section -->
+        <footer>
+
+        </footer>
+    </body>
+</html>
